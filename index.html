@@ -138,6 +138,37 @@
       footer { align-items: flex-start; flex-direction: column; }
     }
   </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.zupipay.com.br/#organization",
+        "name": "ZupiPay",
+        "url": "https://www.zupipay.com.br/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.zupipay.com.br/logo.png",
+          "width": 512,
+          "height": 512
+        },
+        "description": "Gateway de pagamento Pix para empresas. R$ 0,75 fixo por venda, sem mensalidade e com conta grátis.",
+        "areaServed": "BR"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.zupipay.com.br/#website",
+        "name": "ZupiPay",
+        "url": "https://www.zupipay.com.br/",
+        "inLanguage": "pt-BR",
+        "publisher": {
+          "@id": "https://www.zupipay.com.br/#organization"
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <main class="page">
